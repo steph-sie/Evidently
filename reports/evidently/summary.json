@@ -1,0 +1,32 @@
+[
+  {
+    "run": "clean",
+    "share_of_drifted_columns": 0.0,
+    "number_of_columns": 51,
+    "number_of_drifted_columns": 0
+  },
+  {
+    "run": "brightness",
+    "share_of_drifted_columns": 0.27450980392156865,
+    "number_of_columns": 51,
+    "number_of_drifted_columns": 14
+  },
+  {
+    "run": "blur",
+    "share_of_drifted_columns": 0.8431372549019608,
+    "number_of_columns": 51,
+    "number_of_drifted_columns": 43
+  },
+  {
+    "run": "rotation",
+    "share_of_drifted_columns": 0.7254901960784313,
+    "number_of_columns": 51,
+    "number_of_drifted_columns": 37
+  },
+  {
+    "run": "noise",
+    "share_of_drifted_columns": 1.0,
+    "number_of_columns": 51,
+    "number_of_drifted_columns": 51
+  }
+]

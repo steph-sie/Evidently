@@ -27,7 +27,7 @@ A script-only workflow to **generate drifted datasets** and **run Evidently** to
 - Python **3.9–3.11** recommended.
 
 2.2 **Environment setup**
-```bash
+
 python -m venv .venv
 # Windows
 .venv\Scripts\activate
@@ -36,7 +36,7 @@ source .venv/bin/activate
 
 pip install -r requirements.txt
 
-## 3. Folder Structure
+##  3. Folder Structure
 .
 ├─ src/
 │  ├─ build_mnist_drift_data.py      # create reference/current datasets (Parquet)
